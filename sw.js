@@ -1,5 +1,5 @@
 // Kosh service worker: opens offline, updates itself on every open, shows alerts.
-const C = 'kosh-v1';
+const C = 'kosh-v2';
 const SHELL = ['./', './index.html', './app.js', './content.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png', './badge-96.png', './fonts/chakra-petch-latin-500-normal.woff2', './fonts/chakra-petch-latin-700-normal.woff2'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

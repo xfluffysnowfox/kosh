@@ -2,10 +2,11 @@
    Lessons are written for someone who knows nothing about finance yet. */
 window.KOSH_CONTENT = {
 
-VERSION: '1.0.0',
+VERSION: '1.0.1',
 
 CHANGES: [
-  { v: '1.0.0', date: '2026-12-08', text: 'First version: Money, Markets, Learn, Experiment, alerts.' }
+  { v: '1.0.0', date: '2026-12-08', text: 'First version: Money, Markets, Learn, Experiment, alerts.' },
+  { v: '1.0.1', date: '2026-12-08', text: 'Install fix: Kosh installs as its own app on Android again.' }
 ],
 
 /* spending categories; jar says which jar a spend comes out of */

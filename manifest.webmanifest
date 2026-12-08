@@ -2,7 +2,7 @@
  "name": "Kosh",
  "short_name": "Kosh",
  "description": "Your money, your markets, finance from zero.",
- "id": "./",
+ "id": "./kosh-app",
  "start_url": "./#home",
  "scope": "./",
  "display": "standalone",
